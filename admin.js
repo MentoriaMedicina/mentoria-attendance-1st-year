@@ -606,30 +606,30 @@ function setupGroups() {
             All Groups
         </option>
 
-        <option value="Group 1">
-            Group 1
+        <option value="Group 13">
+            Group 13
         </option>
-        <option value="Group 2">
-            Group 2
+        <option value="Group 14">
+            Group 14
         </option>
-        <option value="Group 3">
-            Group 3
-        </option>
-
-        <option value="Group 4">
-            Group 4
+        <option value="Group 15">
+            Group 15
         </option>
 
-        <option value="Group 5">
-            Group 5
+        <option value="Group 17">
+            Group 17
         </option>
 
-        <option value="Group 6">
-            Group 6
+        <option value="Group 18">
+            Group 18
         </option>
 
-        <option value="Group 7">
-            Group 7
+        <option value="Group 19">
+            Group 19
+        </option>
+
+        <option value="Group 20">
+            Group 20
         </option>
 
         
